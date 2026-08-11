@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+xgboost
+matplotlib
+seaborn
+plotly
+folium
+jupyter
+streamlit
+python-pptx
+pillow
