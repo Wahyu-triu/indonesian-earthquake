@@ -1,6 +1,5 @@
 # Data mentah & hasil olahan (besar, reproducible dari sumber Kaggle - lihat README)
 data/raw/
-data/processed/
 
 # Python
 __pycache__/
