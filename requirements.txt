@@ -4,7 +4,7 @@ scikit-learn
 xgboost
 matplotlib
 seaborn
-plotly
+plotly<6.0.0
 folium
 jupyter
 streamlit
